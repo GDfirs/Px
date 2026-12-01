@@ -1,5 +1,5 @@
 module.exports = async (req, res) => {
-  const TARGET = "https://这里换成目标站域名";
+  const TARGET = "https://18comic.vip/";
   const p = req.query.p || "";
   let upstream;
   try {
